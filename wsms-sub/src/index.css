@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ป้องกันขอบขาวรอบตัวเว็บเพื่อให้แถบดำชิดขอบจอพอดี */
+body {
+  margin: 0;
+  padding: 0;
+}
